@@ -1,0 +1,16 @@
+transformers 
+torch 
+pillow 
+requests 
+huggingface-hub 
+accelerate 
+hf_xet 
+torchvision 
+torchaudio
+anthropic 
+pdf2image 
+python-dotenv
+pymupdf
+pytesseract
+numpy
+opencv-python
